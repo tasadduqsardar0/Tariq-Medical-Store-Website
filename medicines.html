@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicines Catalog | Tariq Medical Store</title>
+  <meta name="description" content="Browse genuine medicines, vitamins, syrups, first aid kits, prescription treatments, and skincare products at Tariq Medical Store, Hujra Shah Muqeem.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 Main Bazaar, Hujra Shah Muqeem &bull; Open Daily: 8:00 AM – 11:00 PM</span>
+      <div class="topbar-links">
+        <a href="tel:+923000000000">📞 +92 300 0000000</a>
+        <a href="contact.html#order">Upload Prescription</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Tariq Medical Store Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="9.5" y="3.5" width="5" height="17" rx="1.8" fill="#ffffff"/>
+            <rect x="3.5" y="9.5" width="17" height="5" rx="1.8" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Tariq Medical Store</strong>
+          <span>Main Bazaar, Hujra Shah Muqeem</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="medicines.html" class="active">Medicines</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#order" class="btn btn-primary btn-sm header-cta">Order / Rx</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Medicines Catalog</span>
+        </nav>
+        <h1>Medicines &amp; Healthcare Catalog</h1>
+        <p>Filter by category using the tabs below to explore everyday over-the-counter essentials and prescription items available at Tariq Medical Store.</p>
+      </div>
+    </section>
+
+    <!-- Pure-CSS Filterable Medicines Grid -->
+    <section class="section">
+      <div class="container">
+        <!-- Radio inputs power zero-JavaScript category filtering -->
+        <input type="radio" name="med-filter" id="filter-all" class="filter-radio" checked>
+        <input type="radio" name="med-filter" id="filter-pain" class="filter-radio">
+        <input type="radio" name="med-filter" id="filter-rx" class="filter-radio">
+        <input type="radio" name="med-filter" id="filter-firstaid" class="filter-radio">
+        <input type="radio" name="med-filter" id="filter-skincare" class="filter-radio">
+
+        <div class="filter-tabs" role="tablist" aria-label="Medicine categories">
+          <label for="filter-all">All Products (8)</label>
+          <label for="filter-pain">Pain &amp; Fever</label>
+          <label for="filter-rx">Prescription (Rx)</label>
+          <label for="filter-firstaid">First Aid</label>
+          <label for="filter-skincare">Skin Care</label>
+        </div>
+
+        <div class="medicine-grid medicine-grid-featured">
+          <!-- 1 -->
+          <article class="med-card" data-cat="pain">
+            <div class="med-media">
+              <img src="images/med-pain-relief.jpg" alt="Paracetamol 500mg tablets box and blister pack">
+              <span class="badge badge-otc med-media-badge">OTC</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">Pain &amp; Fever</span>
+                <span class="med-pack">20 Tablets</span>
+              </div>
+              <h3>Paracetamol 500mg Tablets</h3>
+              <p>Everyday relief for headaches, mild body pain, muscle ache, and seasonal fever.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 120</strong>
+                  <span>● In Stock</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="med-card" data-cat="firstaid">
+            <div class="med-media">
+              <img src="images/med-first-aid.jpg" alt="First aid pouch with bandages, antiseptic spray and scissors">
+              <span class="badge badge-otc med-media-badge">OTC</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">First Aid</span>
+                <span class="med-pack">Complete Kit</span>
+              </div>
+              <h3>Essential First Aid &amp; Wound Kit</h3>
+              <p>Home and travel emergency kit containing sterile gauze, tape, spray, and scissors.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 950</strong>
+                  <span>● In Stock</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="med-card" data-cat="rx">
+            <div class="med-media">
+              <img src="images/med-antibiotics.jpg" alt="Prescription antibiotic capsule boxes and blister strips">
+              <span class="badge badge-rx med-media-badge">Rx Required</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">Prescription</span>
+                <span class="med-pack">30 Capsules</span>
+              </div>
+              <h3>Broad-Spectrum Capsules 500mg</h3>
+              <p>Dispensed only against a valid doctor’s prescription with dosage counseling.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 420</strong>
+                  <span>● Prescription Only</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Upload Rx</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="med-card" data-cat="skincare">
+            <div class="med-media">
+              <img src="images/med-skincare.jpg" alt="Dermatology cream tube, pump lotion bottle and gel jar">
+              <span class="badge badge-otc med-media-badge">OTC</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">Skin Care</span>
+                <span class="med-pack">100g Cream</span>
+              </div>
+              <h3>Gentle Derma Barrier Cream</h3>
+              <p>Fragrance-free medical moisturizer for sensitive, dry, and weather-stressed skin.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 550</strong>
+                  <span>● In Stock</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="med-card" data-cat="pain">
+            <div class="med-media">
+              <img src="images/med-pain-relief.jpg" alt="Anti-inflammatory pain relief tablets pack">
+              <span class="badge badge-otc med-media-badge">OTC</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">Pain &amp; Fever</span>
+                <span class="med-pack">20 Tablets</span>
+              </div>
+              <h3>Ibuprofen 400mg Relief Tabs</h3>
+              <p>Targeted relief for joint stiffness, back pain, toothache, and inflammation.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 165</strong>
+                  <span>● In Stock</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="med-card" data-cat="rx">
+            <div class="med-media">
+              <img src="images/med-antibiotics.jpg" alt="Blood pressure maintenance prescription tablets">
+              <span class="badge badge-rx med-media-badge">Rx Required</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">Prescription</span>
+                <span class="med-pack">30 Tablets</span>
+              </div>
+              <h3>Blood Pressure Care Tablets</h3>
+              <p>Monthly chronic-care refill available with valid prescription verification.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 490</strong>
+                  <span>● Prescription Only</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Upload Rx</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="med-card" data-cat="firstaid">
+            <div class="med-media">
+              <img src="images/med-first-aid.jpg" alt="Antiseptic wound dressing and sterile bandage set">
+              <span class="badge badge-otc med-media-badge">OTC</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">First Aid</span>
+                <span class="med-pack">Antiseptic Pack</span>
+              </div>
+              <h3>Antiseptic Spray &amp; Gauze Set</h3>
+              <p>Quick cleansing for minor cuts, scrapes, and everyday household injuries.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 340</strong>
+                  <span>● In Stock</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="med-card" data-cat="skincare">
+            <div class="med-media">
+              <img src="images/med-skincare.jpg" alt="Daily medical soothing lotion bottle">
+              <span class="badge badge-otc med-media-badge">OTC</span>
+            </div>
+            <div class="med-body">
+              <div class="med-meta">
+                <span class="badge badge-cat">Skin Care</span>
+                <span class="med-pack">200ml Pump Bottle</span>
+              </div>
+              <h3>Hydrating Derma Relief Lotion</h3>
+              <p>Dermatologist-tested lightweight lotion that restores natural skin moisture.</p>
+              <div class="med-footer">
+                <div class="med-price">
+                  <strong>PKR 620</strong>
+                  <span>● In Stock</span>
+                </div>
+                <a href="contact.html#order" class="btn btn-primary btn-sm">Order</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="medical-notice">
+          <strong>Important Notice:</strong> Category filtering on this page works using <strong>100% pure CSS</strong> (no JavaScript). Always follow your doctor’s or pharmacist’s instructions before using any medication.
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Can’t Find Your Medicine Listed?</h2>
+            <p>Our store stocks over 2,500 items. Send us the medicine name or upload your doctor’s prescription and we will confirm availability.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html#order" class="btn btn-white">Ask Our Pharmacist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand" style="margin-bottom: 0.5rem;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <rect x="9.5" y="3.5" width="5" height="17" rx="1.8" fill="#ffffff"/>
+                <rect x="3.5" y="9.5" width="17" height="5" rx="1.8" fill="#ffffff"/>
+              </svg>
+            </span>
+            <span>
+              <strong>Tariq Medical Store</strong><br>
+              <span>Hujra Shah Muqeem</span>
+            </span>
+          </div>
+          <p>Your trusted community pharmacy in Main Bazaar, providing authentic medicines, wellness supplies, and caring guidance.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="medicines.html">Medicines Catalog</a></li>
+            <li><a href="services.html">Pharmacy Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact &amp; Order</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Categories</h4>
+          <ul class="footer-links">
+            <li><a href="medicines.html">Pain &amp; Fever</a></li>
+            <li><a href="medicines.html">Cold &amp; Cough</a></li>
+            <li><a href="medicines.html">Vitamins &amp; Immunity</a></li>
+            <li><a href="medicines.html">First Aid Supplies</a></li>
+            <li><a href="medicines.html">Derma &amp; Skin Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Store Location</h4>
+          <ul class="footer-contact-list">
+            <li><span>📍</span><span>Main Bazaar, Hujra Shah Muqeem, District Okara, Punjab</span></li>
+            <li><span>🕒</span><span>Daily: 8:00 AM – 11:00 PM</span></li>
+            <li><span>📞</span><a href="tel:+923000000000">+92 300 0000000</a></li>
+            <li><span>✉️</span><a href="mailto:info@tariqmedicalstore.pk">info@tariqmedicalstore.pk</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Tariq Medical Store — Main Bazaar, Hujra Shah Muqeem. All rights reserved.</span>
+        <span>Built with pure HTML5 &amp; CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
